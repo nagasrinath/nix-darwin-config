@@ -40,6 +40,26 @@
         "type": "github"
       }
     },
+    "diethist": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-darwin"
+        ]
+      },
+      "locked": {
+        "lastModified": 1788487782,
+        "narHash": "sha256-Yvc2v/XR7dxEbkXHBwEvNs01fCbm4PuVnzuozTFKWEA=",
+        "owner": "nagasrinath",
+        "repo": "diethist",
+        "rev": "b833062257b6ac146003cb57def10a48878ad079",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nagasrinath",
+        "repo": "diethist",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -80,6 +100,7 @@
       "inputs": {
         "areofyl-fetch": "areofyl-fetch",
         "darwin": "darwin",
+        "diethist": "diethist",
         "home-manager": "home-manager",
         "nixpkgs-darwin": "nixpkgs-darwin"
       }

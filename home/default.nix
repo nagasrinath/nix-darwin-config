@@ -1,4 +1,5 @@
 {
+  inputs,
   username,
   wmMode,
   wmEngine,
@@ -7,6 +8,7 @@
 }: {
   imports =
     [
+      inputs.diethist.homeManagerModules.diethist
       ./shell.nix
       ./core.nix
       ./starship.nix

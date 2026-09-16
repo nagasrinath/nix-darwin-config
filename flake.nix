@@ -21,6 +21,11 @@
       url = "github:areofyl/fetch";
       inputs.nixpkgs.follows = "nixpkgs-darwin";
     };
+
+    diethist = {
+      url = "github:nagasrinath/diethist";
+      inputs.nixpkgs.follows = "nixpkgs-darwin";
+    };
   };
 
   outputs = inputs @ {
@@ -52,7 +57,7 @@
     specialArgs =
       inputs
       // {
-        inherit username fullname useremail hostname wmMode wmEngine;
+        inherit inputs username fullname useremail hostname wmMode wmEngine;
       };
   in {
     darwinConfigurations."${hostname}" = darwin.lib.darwinSystem {

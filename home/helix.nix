@@ -2,7 +2,7 @@
   programs.helix = {
     enable = true;
     settings = {
-      theme = "tokyonight_transparent";
+      theme = "solarized_dark_transparent";
       editor = {
         bufferline = "multiple";
         cursorline = true;
@@ -54,8 +54,8 @@
       };
     };
 
-    themes.tokyonight_transparent = {
-      inherits = "tokyonight";
+    themes.solarized_dark_transparent = {
+      inherits = "solarized_dark";
       "ui.background" = {};
     };
 
