@@ -8,8 +8,8 @@
     enable = true;
 
     onActivation = {
-      autoUpdate = true;
-      upgrade = true;
+      autoUpdate = false;
+      upgrade = false;
       # Remove any brew/cask/tap not declared here, including app data/configs
       cleanup = "zap";
     };
@@ -56,6 +56,10 @@
         name = "d99kris/nchat";
         trusted = true;
       }
+      {
+        name = "abue-ammar/tinycast";
+        trusted = true;
+      }
     ];
 
     brews = [
@@ -84,7 +88,7 @@
     ];
 
     casks = [
-      # Browsers
+    #   # Browsers
       "brave-browser"
       "firefox"
       "google-chrome"
@@ -92,9 +96,8 @@
       "tor-browser"
       "thebrowsercompany-dia"
 
-      # Development
+    #   # Development
       "jetbrains-toolbox"
-
       "orbstack"
       "postman"
       "sequel-ace"
@@ -106,16 +109,16 @@
       "zed"
       "claude-code"
       "obsidian"
-      "claude"
       "codex"
       "copilot-cli"
 
-      # Communication
+    #   # Communication
       "discord"
+      "halloy"
       "telegram"
       "signal"
 
-      # Productivity & Utilities
+    #   # Productivity & Utilities
       "1password"
       "1password-cli"
       "blip"
@@ -125,26 +128,22 @@
       "tailscale-app"
       "wispr-flow"
       "vincelwt/tap/gloomberb"
+      "abue-ammar/tinycast/tinycast"
       "itsycal"
 
-      # Media & Design
+    #   # Media & Design
       "figma"
       "gimp"
       "iina"
       "obs"
       "spotify"
 
-      # System & Others
-      "font-sf-pro"
-      "nikitabobko/tap/aerospace"
+    #   # System & Others
       "font-fantasque-sans-mono-nerd-font"
       "font-iosevka-nerd-font"
       "font-monocraft-nerd-font"
       "font-sf-mono-nerd-font-ligaturized"
       "ghostty"
-      "transmission"
-      "utm"
-      "steam"
       "xonotic"
       "anydesk"
     ];

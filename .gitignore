@@ -2,3 +2,5 @@
 result
 result-*
 .claude/
+# Local Pi runtime state
+.atl/
