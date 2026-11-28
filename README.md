@@ -67,13 +67,13 @@ Homebrew's `openjdk` formula is keg-only, so `modules/system.nix` symlinks it in
 ## Terminal / shell
 
 - Shell: [fish](home/shell.nix) with [starship](home/starship.nix) prompt, Homebrew on PATH
-- Terminal: [Ghostty](home/ghostty.nix) — Solarized Dark, ComicShannsMono Nerd Font Mono, no "Last login" banner (`~/.hushlogin`)
-- CLI tools ([home/core.nix](home/core.nix)): ripgrep, fzf, eza, zoxide, bat (Solarized Dark theme), yazi, zellij (Solarized Dark, minimal), skim, jq, gh, htop, fastfetch, diethist (sqlite shell history with ctrl-r search, replaces atuin), ollama, tokei, ffmpeg, and language servers/toolchains for Go, Rust, Python, Node + Bun, Lua, Java
+- Terminal: [Ghostty](home/ghostty.nix) and [Kitty](home/kitty.nix) — Gruvbox Dark Hard, InputMono Nerd Font Mono (locally patched, see [fonts.nix](modules/fonts.nix)), no "Last login" banner (`~/.hushlogin`)
+- CLI tools ([home/core.nix](home/core.nix)): ripgrep, fzf, eza, zoxide, bat (Gruvbox Dark theme), yazi, zellij (Gruvbox Dark, minimal), skim, jq, gh, htop, fastfetch, diethist (sqlite shell history with ctrl-r search, replaces atuin), ollama, tokei, ffmpeg, and language servers/toolchains for Go, Rust, Python, Node + Bun, Lua, Java
 
 ## Editors
 
-- [Helix](home/helix.nix) — primary editor, Solarized Dark theme (transparent background), LSPs for Nix/Go/Python/Lua/TS/Java
-- [Neovim](home/neovim.nix) — NvChad-based config, Solarized Dark theme (transparent), set as `$EDITOR`
+- [Helix](home/helix.nix) — primary editor, Gruvbox Dark Hard theme (transparent background), LSPs for Nix/Go/Python/Lua/TS/Java
+- [Neovim](home/neovim.nix) — NvChad-based config, Gruvbox theme (transparent), set as `$EDITOR`
 - [Zed](home/zed.nix)
 
 ## Window management

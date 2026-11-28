@@ -20,7 +20,7 @@
   #       newChadrc="$(cat <<'EOF'
   #   ---@type ChadrcConfig
   #   local M = {}
-  #   M.base46 = { theme = "solarized_dark" }
+  #   M.base46 = { theme = "gruvbox" }
   #   M.ui = { statusline = { theme = "vscode_colored" }, transparency = true }
   #   return M
   #   EOF

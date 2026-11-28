@@ -131,7 +131,7 @@
     zellij = {
       enable = true;
       settings = {
-        theme = "solarized-dark";
+        theme = "gruvbox-dark";
         # minimal UI: no pane frames, stripped hints/progress
         simplified_ui = true;
         pane_frames = false;
@@ -141,7 +141,7 @@
 
     bat = {
       enable = true;
-      config.theme = "Solarized (dark)";
+      config.theme = "gruvbox-dark";
     };
   };
 }

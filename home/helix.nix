@@ -2,7 +2,7 @@
   programs.helix = {
     enable = true;
     settings = {
-      theme = "solarized_dark_transparent";
+      theme = "gruvbox_dark_hard_transparent";
       editor = {
         bufferline = "multiple";
         cursorline = true;
@@ -54,8 +54,8 @@
       };
     };
 
-    themes.solarized_dark_transparent = {
-      inherits = "solarized_dark";
+    themes.gruvbox_dark_hard_transparent = {
+      inherits = "gruvbox_dark_hard";
       "ui.background" = {};
     };
 

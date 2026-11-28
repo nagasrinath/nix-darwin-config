@@ -13,6 +13,7 @@
       ./core.nix
       ./starship.nix
       ./ghostty.nix
+      ./kitty.nix
       ./helix.nix
       ./git.nix
       ./direnv.nix
