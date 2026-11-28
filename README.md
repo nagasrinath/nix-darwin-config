@@ -53,14 +53,14 @@ All set declaratively in `modules/system.nix`:
 
 ## Apps (Homebrew, declared in `modules/apps.nix`)
 
-- **Browsers**: Brave, Firefox, Chrome, Helium, Tor, Dia
-- **Development**: VS Code, Cursor, Zed, Obsidian, JetBrains Toolbox, OrbStack, Docker Desktop, Postman, Sequel Ace, TablePlus, Yaak, Supacode, Amp, opencode (via `anomalyco/tap`), Claude (desktop) & Claude Code, Codex, Copilot CLI
-- **Communication**: Discord, Telegram, Signal, nchat (via `d99kris/nchat`)
-- **Productivity & utilities**: 1Password (+ CLI), ChatGPT, Blip, Free Download Manager, Tailscale, Gloomberb, Itsycal, Wispr Flow, AnyDesk
-- **Media & design**: Figma, GIMP, IINA, OBS, Spotify
-- **System & other**: AeroSpace (tiling WM), Ghostty, Kitty, Nerd Fonts, Passepartout, Transmission, UTM, Steam, Xonotic
-- **Mac App Store**: WhatsApp, WireGuard, Windows App, Xcode
-- **CLI (brew)**: node/npm, ruby, rust, scrcpy, openvpn, container, postgrest, fabric-ai, herdr, happy-coder, jcode, git-filter-repo, mas, trash, mole, mdv, polygraph (full list in `modules/apps.nix`)
+- **Browsers**: Brave, Firefox, Chrome, Dia
+- **Development**: VS Code, Cursor, Zed, Obsidian, JetBrains Toolbox, OrbStack, Postman, Sequel Ace, Amp, opencode (via `anomalyco/tap`), Claude Code, Codex, Copilot CLI, Linear
+- **Communication**: Discord, Telegram, Signal, Superhuman
+- **Productivity & utilities**: 1Password (+ CLI), ChatGPT, Blip, Free Download Manager, Tailscale, Gloomberb (via `vincelwt/tap`), Purge (via `jithin-sabu/tap`), Tinycast, AnyDesk
+- **Media & design**: GIMP, IINA, OBS, Spotify
+- **System & other**: AeroSpace (tiling WM), Ghostty, Kitty, Nerd Fonts
+- **Mac App Store**: WhatsApp, WireGuard, Windows App
+- **CLI (brew)**: node/npm, ruby, rust, scrcpy, openvpn, container, postgrest, terraform, omp (via `can1357/tap`), openjdk & openjdk@17, herdr, happy-coder, git-filter-repo, mas, trash, mole, mdv, polygraph (full list in `modules/apps.nix`)
 
 Homebrew's `openjdk` formula is keg-only, so `modules/system.nix` symlinks it into `/Library/Java/JavaVirtualMachines` via an activation script so `/usr/libexec/java_home` and GUI apps can find it.
 
