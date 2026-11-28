@@ -54,11 +54,11 @@ All set declaratively in `modules/system.nix`:
 ## Apps (Homebrew, declared in `modules/apps.nix`)
 
 - **Browsers**: Brave, Firefox, Chrome, Helium, Tor, Dia
-- **Development**: VS Code, Cursor, Zed, Obsidian, JetBrains Toolbox, OrbStack, Postman, Sequel Ace, TablePlus, Yaak, Supacode, Amp, opencode (via `anomalyco/tap`), Claude (desktop) & Claude Code, Codex, Copilot CLI
+- **Development**: VS Code, Cursor, Zed, Obsidian, JetBrains Toolbox, OrbStack, Docker Desktop, Postman, Sequel Ace, TablePlus, Yaak, Supacode, Amp, opencode (via `anomalyco/tap`), Claude (desktop) & Claude Code, Codex, Copilot CLI
 - **Communication**: Discord, Telegram, Signal, nchat (via `d99kris/nchat`)
 - **Productivity & utilities**: 1Password (+ CLI), ChatGPT, Blip, Free Download Manager, Tailscale, Gloomberb, Itsycal, Wispr Flow, AnyDesk
 - **Media & design**: Figma, GIMP, IINA, OBS, Spotify
-- **System & other**: AeroSpace (tiling WM), Ghostty, Nerd Fonts, Transmission, UTM, Steam, Xonotic
+- **System & other**: AeroSpace (tiling WM), Ghostty, Kitty, Nerd Fonts, Passepartout, Transmission, UTM, Steam, Xonotic
 - **Mac App Store**: WhatsApp, WireGuard, Windows App, Xcode
 - **CLI (brew)**: node/npm, ruby, rust, scrcpy, openvpn, container, postgrest, fabric-ai, herdr, happy-coder, jcode, git-filter-repo, mas, trash, mole, mdv, polygraph (full list in `modules/apps.nix`)
 

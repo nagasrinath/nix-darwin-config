@@ -57,13 +57,21 @@
         trusted = true;
       }
       {
-        name = "abue-ammar/tinycast";
+        name = "jithin-sabu/tap";
+        trusted = true;
+      }
+      {
+        name = "can1357/tap";
+        trusted = true;
+      }
+      {
+        name = "hashicorp/tap";
         trusted = true;
       }
     ];
 
     brews = [
-      "nchat"
+      # fully qualified so `brew bundle cleanup` keeps nchat's dependencies
       "mas"
       "ruby"
       "scrcpy"
@@ -73,7 +81,6 @@
       "openjdk"
       "openvpn"
       "container"
-      "fabric-ai"
       "herdr"
       "trash"
       "mole"
@@ -85,25 +92,26 @@
       "git-filter-repo"
       "happy-coder"
       "rust"
+      "hashicorp/tap/terraform"
+      # "google-cloud-sdk"
+      "can1357/tap/omp"
+      "openjdk@17"
+      "vcpkg"
+      "xcodegen"
     ];
 
     casks = [
-    #   # Browsers
+      #   # Browsers
       "brave-browser"
       "firefox"
       "google-chrome"
-      "helium-browser"
-      "tor-browser"
       "thebrowsercompany-dia"
 
-    #   # Development
+      #   # Development
       "jetbrains-toolbox"
       "orbstack"
       "postman"
       "sequel-ace"
-      "tableplus"
-      "yaak"
-      "supacode"
       "visual-studio-code"
       "cursor"
       "zed"
@@ -111,14 +119,15 @@
       "obsidian"
       "codex"
       "copilot-cli"
+      "linear"
 
-    #   # Communication
+      #   # Communication
       "discord"
-      "halloy"
       "telegram"
       "signal"
+      "superhuman"
 
-    #   # Productivity & Utilities
+      #   # Productivity & Utilities
       "1password"
       "1password-cli"
       "blip"
@@ -126,25 +135,22 @@
       "free-download-manager"
 
       "tailscale-app"
-      "wispr-flow"
       "vincelwt/tap/gloomberb"
-      "abue-ammar/tinycast/tinycast"
-      "itsycal"
+      "jithin-sabu/tap/purge"
+      "tinycast"
 
-    #   # Media & Design
-      "figma"
+      #   # Media & Design
       "gimp"
       "iina"
       "obs"
       "spotify"
 
-    #   # System & Others
+      #   # System & Others
       "font-fantasque-sans-mono-nerd-font"
       "font-iosevka-nerd-font"
       "font-monocraft-nerd-font"
       "font-sf-mono-nerd-font-ligaturized"
       "ghostty"
-      "xonotic"
       "anydesk"
     ];
   };
